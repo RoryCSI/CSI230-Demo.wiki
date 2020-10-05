@@ -1,0 +1,1 @@
+During week 5, for Assignment 5.1 Git, we created this repo and uploaded [hello.sh](https://github.com/RoryCSI/CSI230-Demo/blob/main/hello.sh) to it.
