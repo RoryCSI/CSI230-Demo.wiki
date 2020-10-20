@@ -1,0 +1,1 @@
+I've reviewed the videos and will begin to create the whole script in a skeletal form. Errors and particulars later.
