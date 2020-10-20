@@ -8,5 +8,5 @@ Implemented Checking for Root User.
 Added positional file input and read loop by line - Probably need to start setting up account variables, cut the @email.com off.
 ***
 ###### OCT 20 2020 11:21 AM EDT
-Got the email usernames, now I want to build out the rest of the loop without implementation. 
+Got the email usernames, and improved loop. Now I want to build out the rest of the loop without implementation. 
 Lines like:"#Create Passwords here"
