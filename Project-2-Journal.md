@@ -23,8 +23,10 @@ Next, will create the user and group.
 Was looking at email, since it's apparently been tricky.  
 Found an interesting strat for emailing on stackoverflow that claims to not need any thing like mailutils.  
 Answering ["_How to send email from Terminal?_"](https://stackoverflow.com/questions/8260858/how-to-send-email-from-terminal), Aliaksandr Sushkevich says
-<pre>curl --url 'smtps://smtp.gmail.com:465' --ssl-reqd \
+```
+curl --url 'smtps://smtp.gmail.com:465' --ssl-reqd \
   --mail-from 'from-email@gmail.com' \
   --mail-rcpt 'to-email@gmail.com' \
   --user 'from-email@gmail.com:YourPassword' \
-  -T <(echo -e 'From: from-email@gmail.com\nTo: to-email@gmail.com\nSubject: Curl Test\n\nHello') </pre>
+  -T <(echo -e 'From: from-email@gmail.com\nTo: to-email@gmail.com\nSubject: Curl Test\n\nHello')
+```
