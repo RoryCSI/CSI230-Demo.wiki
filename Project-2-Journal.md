@@ -18,3 +18,12 @@ I will see about creating the password for each user.
 ###### OCT 20 2020 11:41 AM EDT
 Got the password, <pre>openssl rand -base64 32</pre>  From [How To Geek: 10 ways to generate a random password from the command line](https://www.howtogeek.com/howto/30184/10-ways-to-generate-a-random-password-from-the-command-line/)  
 Next, will create the user and group.
+***
+###### OCT 20 2020 12:53 PM EDT
+Found an interesting solution on stackoverflow that claims to not need any thing like mailutils.  
+Answering ["_How to send email from Terminal?_"](https://stackoverflow.com/questions/8260858/how-to-send-email-from-terminal), Aliaksandr Sushkevich says
+<pre>curl --url 'smtps://smtp.gmail.com:465' --ssl-reqd \
+  --mail-from 'from-email@gmail.com' \
+  --mail-rcpt 'to-email@gmail.com' \
+  --user 'from-email@gmail.com:YourPassword' \
+  -T <(echo -e 'From: from-email@gmail.com\nTo: to-email@gmail.com\nSubject: Curl Test\n\nHello') </pre>
