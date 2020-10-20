@@ -1,7 +1,12 @@
+###### OCT 20 2020 10:45 AM EDT
 I've reviewed the videos and will begin to create the whole script in a skeletal form.  
 Errors and particulars later.
 
 ***
-
+###### OCT 20 2020 11:00 AM EDT
 Implemented Checking for Root User.  
 Added positional file input and read loop by line - Probably need to start setting up account variables, cut the @email.com off.
+***
+###### OCT 20 2020 11:21 AM EDT
+Got the email usernames, now I want to build out the rest of the loop without implementation. 
+Lines like:"#Create Passwords here"
