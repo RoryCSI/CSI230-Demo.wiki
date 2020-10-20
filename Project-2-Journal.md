@@ -20,7 +20,8 @@ Got the password, <pre>openssl rand -base64 32</pre>  From [How To Geek: 10 ways
 Next, will create the user and group.
 ***
 ###### OCT 20 2020 12:53 PM EDT
-Found an interesting solution on stackoverflow that claims to not need any thing like mailutils.  
+Was looking at email, since it's apparently been tricky.  
+Found an interesting strat for emailing on stackoverflow that claims to not need any thing like mailutils.  
 Answering ["_How to send email from Terminal?_"](https://stackoverflow.com/questions/8260858/how-to-send-email-from-terminal), Aliaksandr Sushkevich says
 <pre>curl --url 'smtps://smtp.gmail.com:465' --ssl-reqd \
   --mail-from 'from-email@gmail.com' \
