@@ -10,3 +10,7 @@ Added positional file input and read loop by line - Probably need to start setti
 ###### OCT 20 2020 11:21 AM EDT
 Got the email usernames, and improved loop. Now I want to build out the rest of the loop without implementation. 
 Lines like:"#Create Passwords here"
+***
+###### OCT 20 2020 11:28 AM EDT
+I've got #commented sections for all the things I think I'll need to do.  
+I will see about creating the password for each user.
