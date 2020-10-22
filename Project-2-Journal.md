@@ -50,3 +50,7 @@ from [https://www.howtogeek.com/50787/add-a-user-to-a-group-or-second-group-on-l
 ###### OCT 22 2020 10:40 AM EDT
 Requiring password to be changed on login. The following website presented a passwd option as well as chage. passwd --expire is more readable to me, so I will use it for now.
 [https://www.tecmint.com/force-user-to-change-password-next-login-in-linux/](https://www.tecmint.com/force-user-to-change-password-next-login-in-linux/)
+***
+###### OCT 22 2020 11:10 AM EDT
+Trying to implement the curl smtp thing to distribute emails. I added a nice little prompt that hides the password by referencing this site [https://ryanstutorials.net/bash-scripting-tutorial/bash-input.php](https://ryanstutorials.net/bash-scripting-tutorial/bash-input.php).  
+For now, the thing says curl: (67) Access denied. Debugging...
