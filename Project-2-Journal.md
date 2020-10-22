@@ -46,3 +46,7 @@ Created CSI230 group and adding new users to it via
 usermod -a -G examplegroup exampleusername
 ```
 from [https://www.howtogeek.com/50787/add-a-user-to-a-group-or-second-group-on-linux/](https://www.howtogeek.com/50787/add-a-user-to-a-group-or-second-group-on-linux/)
+***
+###### OCT 22 2020 10:40 AM EDT
+Requiring password to be changed on login. The following website presented a passwd option as well as chage. passwd --expire is more readable to me, so I will use it for now.
+[https://www.tecmint.com/force-user-to-change-password-next-login-in-linux/](https://www.tecmint.com/force-user-to-change-password-next-login-in-linux/)
