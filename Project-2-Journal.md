@@ -53,4 +53,7 @@ Requiring password to be changed on login. The following website presented a pas
 ***
 ###### OCT 22 2020 11:10 AM EDT
 Trying to implement the curl smtp thing to distribute emails. I added a nice little prompt that hides the password by referencing this site [https://ryanstutorials.net/bash-scripting-tutorial/bash-input.php](https://ryanstutorials.net/bash-scripting-tutorial/bash-input.php).  
-For now, the thing says curl: (67) Access denied. Debugging...
+For now, the thing says curl: (67) Login denied. Debugging...
+***
+###### OCT 22 2020 11:42 AM EDT
+I now know the value of '$var' vs "$var". Everything is working I think, now. I will create snapshots and verify the account creations.
