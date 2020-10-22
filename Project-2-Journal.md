@@ -34,3 +34,8 @@ curl --url 'smtps://smtp.gmail.com:465' --ssl-reqd \
 ###### OCT 22 2020 9:54 AM EDT
 Added check for existing user using simple ID command output, help from [https://superuser.com/questions/336275/find-out-if-user-name-exists](https://superuser.com/questions/336275/find-out-if-user-name-exists)  
 Now looking to create user.
+***
+###### OCT 22 2020 10:23 AM EDT
+Added add user using username and password, help from 
+[https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/](https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/)  
+and [https://stackoverflow.com/questions/714915/using-the-passwd-command-from-within-a-shell-script](https://stackoverflow.com/questions/714915/using-the-passwd-command-from-within-a-shell-script)
