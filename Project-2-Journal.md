@@ -40,7 +40,7 @@ Added add user using username and password, help from
 [https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/](https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/)  
 and [https://stackoverflow.com/questions/714915/using-the-passwd-command-from-within-a-shell-script](https://stackoverflow.com/questions/714915/using-the-passwd-command-from-within-a-shell-script)
 ***
-###### OCT 22 2020 10:23 AM EDT
+###### OCT 22 2020 10:33 AM EDT
 Created CSI230 group and adding new users to it via 
 ```
 usermod -a -G examplegroup exampleusername
