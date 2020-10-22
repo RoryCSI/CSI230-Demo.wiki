@@ -57,3 +57,6 @@ For now, the thing says curl: (67) Login denied. Debugging...
 ***
 ###### OCT 22 2020 11:42 AM EDT
 I now know the value of '$var' vs "$var". Everything is working I think, now. I will create snapshots and verify the account creations.
+***
+###### OCT 22 2020 11:53 AM EDT
+Everything seems correct. I will be looking to record the demo, now. I also need to add prof to emails.txt, and to make sure that I can ssh in
