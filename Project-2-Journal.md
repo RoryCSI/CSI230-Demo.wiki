@@ -30,3 +30,7 @@ curl --url 'smtps://smtp.gmail.com:465' --ssl-reqd \
   --user 'from-email@gmail.com:YourPassword' \
   -T <(echo -e 'From: from-email@gmail.com\nTo: to-email@gmail.com\nSubject: Curl Test\n\nHello')
 ```
+***
+###### OCT 22 2020 9:54 AM EDT
+Added check for existing user using simple ID command output, help from [https://superuser.com/questions/336275/find-out-if-user-name-exists](https://superuser.com/questions/336275/find-out-if-user-name-exists)  
+Now looking to create user.
