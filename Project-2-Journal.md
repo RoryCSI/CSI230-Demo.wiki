@@ -60,3 +60,6 @@ I now know the value of '$var' vs "$var". Everything is working I think, now. I 
 ***
 ###### OCT 22 2020 11:53 AM EDT
 Everything seems correct. I will be looking to record the demo, now. I also need to add prof to emails.txt, and to make sure that I can ssh in
+***
+###### OCT 22 2020 12:48 PM EDT
+I just did the final video, and realized I typo'd "passord". Fixed now in the script, but I'm not going to rerecord, unfortunately. Everything worked as intended. I made two videos, one of the big run, and one of the run to change the passwd of an existing user. Just need to scrape everything together for delivery, now.
